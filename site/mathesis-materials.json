@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "oeis-a288476-replacement-iterate-length",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/oeis-a288476-replacement-iterate-length",
-  "site_url": "https://papers.trureturing.org/oeis-a288476-replacement-iterate-length/",
   "doi": "10.5281/zenodo.24486346",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/oeis-a288476-replacement-iterate-length",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/oeis-a288476-replacement-iterate-length/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "oeis-a288476-replacement-iterate-length"
 }
